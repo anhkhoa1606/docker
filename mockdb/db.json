@@ -1,0 +1,6 @@
+{
+  "faqs": [
+    { "id": 1, "question": "UniFAQ là gì?", "answer": "Là hệ thống hỏi đáp AI cho sinh viên do Khoa phát triển." },
+    { "id": 2, "question": "Khoa đang học gì?", "answer": "Cường đang học về Docker Compose và containerization." }
+  ]
+}

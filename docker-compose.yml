@@ -1,0 +1,16 @@
+services:
+  unifaq-app:
+    build: ./app
+    container_name: unifaq-app
+    ports:
+      - "3000:3000"
+    depends_on:
+      - unifaq-mockdb
+
+  unifaq-mockdb:
+    image: clue/json-server
+    container_name: unifaq-mockdb
+    volumes:
+      - ./mockdb/db.json:/data/db.json
+    ports:
+      - "3001:80"
